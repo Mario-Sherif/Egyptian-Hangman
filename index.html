@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hangman</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="game-container">
+        <h1>Hangman Egypt version</h1>
+        
+        <div id="hangman-visual">
+            <svg height="250" width="200">
+                <line x1="20" y1="230" x2="180" y2="230" class="draw-line" /> <line x1="100" y1="230" x2="100" y2="20" class="draw-line" /> <line x1="100" y1="20" x2="150" y2="20" class="draw-line" /> <line x1="150" y1="20" x2="150" y2="50" class="draw-line" /> <circle cx="150" cy="70" r="20" class="body-part head" /> <line x1="150" y1="90" x2="150" y2="150" class="body-part body" /> <line x1="150" y1="110" x2="130" y2="130" class="body-part arm-l" /> <line x1="150" y1="110" x2="170" y2="130" class="body-part arm-r" /> <line x1="150" y1="150" x2="130" y2="180" class="body-part leg-l" /> <line x1="150" y1="150" x2="170" y2="180" class="body-part leg-r" /> </svg>
+        </div>
+
+        <div id="word-display">_ _ _ _ _ _</div>
+        <div id="result-image-container">
+          <img id="win-img" src="win.jpg">
+          <img id="lose-img" src="lose.jpg">
+      </div>
+        <div id="keyboard">
+            </div>
+        <p>المحاولات المتبقية: <span id="attempts">6</span></p>
+        <button id="reset-btn" onclick="initGame()">عايز ألعب تانى</button>
+    </div>
+
+    <div id="fireworks-container"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
