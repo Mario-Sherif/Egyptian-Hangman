@@ -32,10 +32,10 @@ body {
 button.letter-btn {
     padding: 10px;
     font-size: 1.2em;
-    cursor: pointer;
+    cursor:pointer;
     background: #e0e0e0;
-    border: 1px solid #ccc;
-    border-radius: 5px;
+    border: 3px solid #ccc;
+    border-radius: 20px;
     transition: background 0.3s;
 }
 
